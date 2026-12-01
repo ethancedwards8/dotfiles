@@ -27,7 +27,7 @@
 
   environment.systemPackages = with pkgs; [
     pciutils
-    nvtopPackages.nvidia
+    nvtop
     btop-cuda
     cudaPackages.nvbandwidth
     cudaPackages.cuda_cuobjdump

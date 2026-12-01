@@ -18,6 +18,8 @@
     ../home-manager/work.nix
   ];
 
+  zramSwap.enable = true;
+
   environment.variables.AWS_DEFAULT_REGION = "us-west-2";
 
   networking.hostName = "work-devbox";
