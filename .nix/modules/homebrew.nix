@@ -18,7 +18,7 @@
       "okta-verify"
       "orbstack"
       "postman"
-      "zed"
+      "gram"
     ];
   };
 

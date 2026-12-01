@@ -2,7 +2,7 @@
 
 {
   home.packages = with pkgs; [
-    zed-editor
+    gram
 
     (vscode-with-extensions.override {
       vscode = pkgs.vscodium;
