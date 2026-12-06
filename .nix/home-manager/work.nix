@@ -6,6 +6,8 @@
   ];
 
   home.packages = with pkgs; [
+    opencode
+    antigravity-cli
     devin-cli
     pi-coding-agent
     codex
