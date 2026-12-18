@@ -88,6 +88,10 @@
       systemConfigs.archpc = mkSystem [ ./systems/archpc.nix ];
       archpc = self.systemConfigs.archpc.config.build.toplevel;
 
+      # home-manager switch --flake 'github:ethancedwards8/dotfiles?dir=.nix#devbox'
+      homeConfigurations.devbox = mkHome "x86_64-linux" [ ./home-manager/devbox.nix ];
+      devbox = self.homeConfigurations.devbox.activationPackage;
+
       # build usb with .#usb.<system>
       usb = (mkNixos "x86_64-linux" [ ./systems/usb.nix ]).config.system.build.isoImage;
 
