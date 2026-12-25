@@ -85,6 +85,9 @@
       nixosConfigurations.nixvm = mkNixos "x86_64-linux" [ ./systems/nixvm.nix ];
       nixvm = self.nixosConfigurations.nixvm.config.system.build.toplevel;
 
+      nixosConfigurations.helios = mkNixos "aarch64-linux" [ ./systems/helios.nix ];
+      helios = self.nixosConfigurations.helios.config.system.build.toplevel;
+
       systemConfigs.archpc = mkSystem [ ./systems/archpc.nix ];
       archpc = self.systemConfigs.archpc.config.build.toplevel;
 
