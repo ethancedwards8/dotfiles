@@ -4,7 +4,6 @@
   imports = [
     ./packages.nix
     ./nix.nix
-    ./fun.nix
     ./cachix.nix
   ];
 

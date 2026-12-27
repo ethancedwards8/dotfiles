@@ -15,6 +15,7 @@
 
   environment.systemPackages = with pkgs; [
     inputs.system-manager.packages.${pkgs.stdenv.hostPlatform.system}.default
+    nixpkgs-reviewFull
   ];
 
   nix.enable = true;
