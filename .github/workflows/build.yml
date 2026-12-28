@@ -37,7 +37,7 @@ jobs:
 
       - name: MacOS Build
         if: matrix.os == 'macos-latest'
-        run: nix build -L .nix#{mbair,work}
+        run: nix build -L .nix#mbair
 
       - name: Deploy
         run: |
