@@ -5,6 +5,5 @@
     awscli2
     k9s
     kubectl
-    modal
   ];
 }
