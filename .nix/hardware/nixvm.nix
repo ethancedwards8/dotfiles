@@ -5,9 +5,6 @@
     [ (modulesPath + "/profiles/qemu-guest.nix")
     ];
 
-  # build machine
-  boot.binfmt.emulatedSystems = [ "aarch64-linux" "riscv64-linux" ];
-
   boot.loader.systemd-boot.enable = true;
   boot.loader.efi.canTouchEfiVariables = true;
 
