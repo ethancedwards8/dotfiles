@@ -10,6 +10,9 @@
     ../modules/cuda.nix
   ];
 
+  # ebpf kernel bs
+  boot.kernelPackages = lib.mkForce pkgs.linuxPackages_7_3;
+
   hardware.nvidia.open = lib.mkForce false;
   hardware.nvidia.package = config.boot.kernelPackages.nvidiaPackages.legacy_580;
 
