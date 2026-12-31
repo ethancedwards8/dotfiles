@@ -15,7 +15,7 @@
     wget
     starship
   ]
-  ++ lib.optionals pkgs.stdenv.hostPlatform.isDarwin [ nvtopPackages.apple btop ];
+  ++ lib.optionals pkgs.stdenv.hostPlatform.isDarwin [ nvtop btop ];
 
   nixpkgs.overlays = [
     # inputs.nur.overlays.default
