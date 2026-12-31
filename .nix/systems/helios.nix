@@ -7,6 +7,9 @@
     ../modules/linux.nix
   ];
 
+  # ebpf kernel bs
+  boot.kernelPackages = lib.mkForce pkgs.linuxPackages_7_3;
+
   boot.kernel.sysctl."net.ipv4.ip_unprivileged_port_start" = 80;
 
   services.k3s = {
