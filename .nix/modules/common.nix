@@ -19,8 +19,6 @@
     shell = pkgs.bashInteractive;
   };
 
-  programs.nix-index.enable = true;
-
   programs.direnv.enable = true;
   programs.direnv.nix-direnv.enable = true;
 
